@@ -1,0 +1,23 @@
+# Compiled Executables
+*.exe
+*.out
+*.app
+a.out
+
+# Object & Library files
+*.o
+*.obj
+*.so
+*.dylib
+
+# IDE and Build directories
+.vscode/
+.idea/
+build/
+bin/
+cmake-build-debug/
+cmake-build-release/
+
+# System files
+.DS_Store
+Thumbs.db
